@@ -1,0 +1,14 @@
+Case,Input,Expected,Actual,Status
+Money,12.34,1234 centavos,1234,PASS automated
+Invalid money,NaN or negative,ValueError,ValueError,PASS automated
+Price status,80 vs 40–70,Above baseline,Above baseline,PASS automated
+Budget suggestion,Multiple budgets,Estimate within budget,Within budget,PASS automated
+CRUD,Create update delete list items,Correct totals and cascade,Correct totals and cascade,PASS automated
+Duplicate list,Same title twice,Rejected,IntegrityError,PASS automated
+GUI startup,Launch app,Window opens,Process remained running,PASS smoke only
+Search,Rose,Matching row,,PENDING
+Update price,90,Above baseline,,PENDING
+Create list,Gift budget 500,Saved list,,PENDING
+Record actual,600 on budget 500,Remaining -100,,PENDING
+Delete item,Select and confirm,Item removed,,PENDING
+Restart,Close and reopen,Records persist,,PENDING

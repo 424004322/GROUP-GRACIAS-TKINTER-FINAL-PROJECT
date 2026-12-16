@@ -1,0 +1,11 @@
+test_budget (test_database.Tests.test_budget) ... ok
+test_crud (test_database.Tests.test_crud) ... ok
+test_duplicate (test_database.Tests.test_duplicate) ... ok
+test_invalid (test_database.Tests.test_invalid) ... ok
+test_money (test_database.Tests.test_money) ... ok
+test_status (test_database.Tests.test_status) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.006s
+
+OK
